@@ -14,13 +14,6 @@ const projects = [
     github: 'https://github.com/Cavalcantiof/organizador-downloads',
   },
   {
-    title: 'Assistente com IA via API',
-    problem: 'Responder dúvidas frequentes e resumir textos longos rapidamente.',
-    solution: 'Integração com API de IA com interface web simples para enviar perguntas e ver respostas.',
-    techs: ['Python', 'IA', 'APIs', 'React'],
-    github: 'https://github.com/Cavalcantiof',
-  },
-  {
     title: 'Portfólio Pessoal',
     problem: 'Reunir projetos, tecnologias e contatos em um só lugar para vagas de estágio.',
     solution: 'Aplicação web responsiva componentizada em React com Vite.',

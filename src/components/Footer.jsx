@@ -11,11 +11,11 @@ function Footer() {
         </p>
 
         <div className="footer-links">
-          <a href="mailto:seuemail@exemplo.com" className="btn btn-primary">
+          <a href="mailto:samuelcavalcantida@gmail.com" className="btn btn-primary">
             Enviar e-mail
           </a>
           <a
-            href="https://github.com/seu-usuario"
+            href="https://github.com/Cavalcantiof"
             target="_blank"
             rel="noreferrer"
             className="btn btn-secondary"
@@ -23,7 +23,7 @@ function Footer() {
             GitHub
           </a>
           <a
-            href="https://linkedin.com/in/seu-usuario"
+            href="https://www.linkedin.com/in/samuelcavalcantiof/"
             target="_blank"
             rel="noreferrer"
             className="btn btn-secondary"
